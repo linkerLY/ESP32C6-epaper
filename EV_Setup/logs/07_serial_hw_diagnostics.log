@@ -1,0 +1,108 @@
+﻿=== Serial monitor opened on COM6 @ 115200 baud [2026-12-21T13:53:36.7240868+08:00] ===
+[13:53:36.986] us: PASS (EXIO0_EPD=1 EXIO1_AUD=1 EXIO3_PA=0 EXIO4_LED=0 EXIO5_HOLD=1)
+[13:53:36.993] [I2C] Post-power scan found: 0x18 0x20 0x51
+[13:53:36.993] 
+[13:53:36.994] [ES8311 @ 0x18]
+[13:53:36.995]   ID regs: 0xFD=0x83 0xFE=0x11 0xFF=0x01 -> PASS
+[13:53:36.996] 
+[13:53:36.997] [PCF85063 RTC @ 0x51] (Non-destructive read, OS flag & time preserved)
+[13:53:36.998] ESP-ROM:esp32c6-20220919
+[13:53:36.999] Build:Sep 19 2022
+[13:53:37.000] rst:0x15 (USB_UART_HPSYS),boot:0x6f (SPI_FAST_FLASH_BOOT)
+[13:53:37.001] Saved PC:0x4080bb78
+[13:53:37.001] SPIWP:0xee
+[13:53:37.002] mode:DIO, clock div:2
+[13:53:37.003] load:0x40875730,len:0x12e0
+[13:53:37.004] load:0x4086b910,len:0xda8
+[13:53:37.005] load:0x4086e610,len:0x3180
+[13:53:37.006] entry 0x4086b910
+[13:53:37.263] 
+[13:53:37.265] ========================================================
+[13:53:37.266] [DIAG] ESP32-C6-ePaper-1.54 Hardware Diagnostics Suite
+[13:53:37.267] ========================================================
+[13:53:37.267] 
+[13:53:37.268] --- [TEST 1] 64KB RAM Alloc & R/W Verify ---
+[13:53:37.281] [RAM] size=65536 heap_before=341096 heap_during=275544 heap_after=341096 err_pass1=0 err_pass2=0 -> PASS
+[13:53:37.282] 
+[13:53:37.283] --- [TEST 2] Shared I2C Bus & TCA9554 / ES8311 / RTC / SHTC3 ---
+[13:53:37.284] [I2C] i2c_new_master_bus(SDA=18, SCL=8) => ESP_OK
+[13:53:37.296] [I2C] Initial scan found: 0x18 0x20 0x51 0x70 (count=4)
+[13:53:37.297] 
+[13:53:37.298] [TCA9554 @ 0x20]
+[13:53:37.299]   Before: IN=0xE7 OUT=0x23 POL=0x00 CFG=0xC4 (errs=0,0,0,0)
+[13:53:37.301]   Write : target_OUT=0x23 target_CFG=0xC4 (w=0,0)
+[13:53:37.302]   Readbk: IN=0xE7 OUT=0x23 CFG=0xC4
+[13:53:37.303]   Status: PASS (EXIO0_EPD=1 EXIO1_AUD=1 EXIO3_PA=0 EXIO4_LED=0 EXIO5_HOLD=1)
+[13:53:37.516] [I2C] Post-power scan found: 0x18 0x20 0x51 0x70
+[13:53:37.517] 
+[13:53:37.518] [ES8311 @ 0x18]
+[13:53:37.519]   ID regs: 0xFD=0x83 0xFE=0x11 0xFF=0x01 -> PASS
+[13:53:37.520] 
+[13:53:37.521] [PCF85063 RTC @ 0x51] (Non-destructive read, OS flag & time preserved)
+[13:53:40.016]   Sample1: 2000-03-04 (w6) 08:05:56 | CTRL1=0x00 CTRL2=0x00 STOP=0 OS=1 SEC_RAW=0xD6
+[13:53:40.022]   Sample2 (+2.5s): 2000-03-04 (w6) 08:05:59 | OS=1 delta_sec=3
+[13:53:40.024]   Summary: I2C=PASS | Ticking=PASS (delta=3s) | OS_Flag=1 (OS=1: oscillator integrity lost / calendar time not trustworthy until set)
+[13:53:40.025] 
+[13:53:40.026] [SHTC3 @ 0x70]
+[13:53:40.049]   Wake=ESP_OK | ID=0x0887 (CRC OK: calc=0x5B rx=0x5B, mask0807=MATCH)
+[13:53:40.054]   Raw: T=0x699D (CRC OK) RH=0x2849 (CRC OK)
+[13:53:40.056]   Temp(datasheet)=27.20 C | Temp(Waveshare -6C offset)=21.20 C | RH=15.74 % -> PASS
+[13:53:40.057] 
+[13:53:40.058] --- [TEST 3] Wi-Fi Scan (STA, no connect) ---
+[13:53:43.241] [WIFI] scanNetworks => 21 networks found -> PASS
+[13:53:43.244]   #01 RSSI= -32 dBm Ch= 9 Auth=3 SSID='HWL_01'
+[13:53:43.245]   #02 RSSI= -53 dBm Ch= 6 Auth=0 SSID='GT-Guest'
+[13:53:43.246]   #03 RSSI= -53 dBm Ch= 6 Auth=4 SSID='GT-Tunnel'
+[13:53:43.248]   #04 RSSI= -53 dBm Ch= 6 Auth=4 SSID=''
+[13:53:43.249]   #05 RSSI= -54 dBm Ch= 6 Auth=0 SSID='GT-Meeting'
+[13:53:43.250]   #06 RSSI= -54 dBm Ch= 6 Auth=0 SSID='GT-IOT'
+[13:53:43.251]   #07 RSSI= -54 dBm Ch= 6 Auth=5 SSID='GT-EMT'
+[13:53:43.252]   #08 RSSI= -55 dBm Ch= 6 Auth=5 SSID='Goertek'
+[13:53:43.257]   #09 RSSI= -59 dBm Ch= 1 Auth=3 SSID='vivo Y50'
+[13:53:43.259]   #10 RSSI= -60 dBm Ch=11 Auth=5 SSID='Goertek'
+[13:53:43.259] 
+[13:53:43.260] --- [TEST 4] BLE Scan (3s, keeping controller initialized) ---
+[13:53:46.466] [BLE] Discovered 106 devices -> PASS
+[13:53:46.468]   #01 Addr=04:3a:1e:1c:d9:4f RSSI= -76 Name=''
+[13:53:46.470]   #02 Addr=08:3d:3b:07:08:10 RSSI= -68 Name=''
+[13:53:46.471]   #03 Addr=08:7e:c8:2e:93:2c RSSI= -70 Name=''
+[13:53:46.471]   #04 Addr=09:2e:06:97:01:55 RSSI= -77 Name=''
+[13:53:46.473]   #05 Addr=09:a2:1b:6a:4c:0b RSSI= -56 Name=''
+[13:53:46.474]   #06 Addr=09:c3:59:c9:27:0b RSSI= -81 Name=''
+[13:53:46.476]   #07 Addr=0b:65:72:0e:fb:e4 RSSI= -64 Name=''
+[13:53:46.477]   #08 Addr=0b:af:6a:ef:54:50 RSSI= -76 Name=''
+[13:53:46.478]   #09 Addr=10:e3:1e:6a:a8:ba RSSI= -25 Name=''
+[13:53:46.479]   #10 Addr=11:a9:aa:a9:74:70 RSSI= -76 Name=''
+[13:53:46.480] [BLE] NOTE: Skipped BLEDevice::deinit(true) per Arduino-ESP32 3.3.0 controller release heap limitation.
+[13:53:46.481] 
+[13:53:46.482] --- [TEST 5] Shared SPI: TF Card (Mount/Sector/Dir) + e-Paper 200x200 ---
+[13:53:46.483] [SPI] spi_bus_initialize(SPI2, MISO=4, MOSI=5, SCK=6) => ESP_OK
+[13:53:46.484] 
+[13:53:46.485] [TF_CARD] Mounting /sdcard (format_if_mount_failed=false, up to 3 attempts)
+[13:53:46.523]   Attempt 1 (max_freq=10000 kHz)...
+[13:53:46.591] [TF_CARD] MOUNT PASS: name='00000' capacity=29.81 GB (32010928128 bytes, 62521344 sectors x 512 B) freq=10000 kHz
+[13:53:46.593] [TF_CARD] Sector0 read PASS: sig=0x55 0xAA (MBR/VBR_VALID), first8=33 C0 8E D0 BC 00 7C 8E
+[13:53:46.606] [TF_CARD] Root directory entries (/sdcard):
+[13:53:46.608]   [01] <DIR>  time_lapse                       0 bytes
+[13:53:46.608]   [02] <DIR>  record                           0 bytes
+[13:53:46.609]   [03] <DIR>  log                              0 bytes
+[13:53:46.611]   [04] <DIR>  abnormal_log                     0 bytes
+[13:53:46.612]   [05] <FILE> sdcard.txt                       13 bytes
+[13:53:46.612]   [06] <DIR>  mic-spk-tests                    0 bytes
+[13:53:46.615] [TF_CARD] Directory enum PASS: total 6 entries
+[13:53:46.616] 
+[13:53:46.616] --- [TEST 6] Battery ADC (GPIO0) ---
+[13:53:46.675] [ADC] GPIO0 raw_avg=2042 pin_mv=2033 (cali=OK) -> VBAT_est=4.066 V
+[13:53:46.677] [ADC] CAVEAT: Without battery connected, USB power can still yield ~4.15V; confirm physical battery connection.
+[13:53:46.677] 
+[13:53:46.678] [EPD] Initializing 1.54" 200x200 e-Paper (confirming EXIO0=1 first)
+[13:53:46.679] [EPD] TCA9554 OUT=0x23 -> EXIO0(EPD_PWR)=1
+[13:53:46.679] [EPD] esp_lcd_new_panel_io_spi => ESP_OK
+[13:53:48.594] [EPD] BUSY waits (ms): hw_rst=0 sw_rst=5 wf=9 lut=0 refresh=1775 -> CMD_AND_BUSY_OK (visual confirmation required)
+[13:53:48.642] 
+[13:53:48.678] --- [TEST 7] BOOT (GPIO9) & PWR (GPIO2) Buttons (OneButton 2.6.2) ---
+[13:53:48.712] [BTN] Initial levels: BOOT(GPIO9)=1 PWR(GPIO2)=1 (1=released, 0=pressed)
+[13:53:48.720] [BTN] Ready: press BOOT or PWR to verify debounced events.
+[13:53:48.751] 
+[13:53:48.759] [DIAG] ALL_AUTOMATED_TESTS_DONE (listening for BOOT/PWR buttons)
+[13:53:58.598] [DIAG_HB] uptime_ms=21546 free_heap=285552 BOOT=1 PWR=1

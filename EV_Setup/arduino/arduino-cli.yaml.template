@@ -1,0 +1,13 @@
+board_manager:
+  additional_urls:
+    - https://espressif.github.io/arduino-esp32/package_esp32_index.json
+directories:
+  data: <EV_SETUP_DIR>\arduino\data
+  downloads: <EV_SETUP_DIR>\arduino\downloads
+  user: <EV_SETUP_DIR>\arduino\user
+library:
+  enable_unsafe_install: true
+network:
+  connection_timeout: 300s
+updater:
+  enable_notification: false

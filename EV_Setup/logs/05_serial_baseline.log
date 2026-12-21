@@ -1,0 +1,39 @@
+﻿=== Serial monitor opened on COM6 @ 115200 baud [2026-12-21T13:53:15.4936265+08:00] ===
+[13:53:15.753] h Mode/Freq : QIO @ 80 MHz
+[13:53:15.763] Arduino/IDF SDK : v5.5-1-gb66b5448e0
+[13:53:15.764] eFuse MAC       : 20:6E:F1:FF:FE:16
+[13:53:15.765] Free Heap       : 435760 bytes
+[13:53:15.767] Sketch Size     : 269760 / 3415488 bytes
+[13:53:15.768] [BASELINE] BOOT_OK
+[13:53:15.769] [HB] seq=2 uptime_ms=2393 free_heap=435652 min_free_heap=430992
+[13:53:15.770] ESP-ROM:esp32c6-20220919
+[13:53:15.771] Build:Sep 19 2022
+[13:53:15.773] rst:0x15 (USB_UART_HPSYS),boot:0x6f (SPI_FAST_FLASH_BOOT)
+[13:53:15.774] Saved PC:0x40803564
+[13:53:15.775] SPIWP:0xee
+[13:53:15.776] mode:DIO, clock div:2
+[13:53:15.777] load:0x40875730,len:0x12e0
+[13:53:15.778] load:0x4086b910,len:0xda8
+[13:53:15.779] load:0x4086e610,len:0x3180
+[13:53:15.780] entry 0x4086b910
+[13:53:15.816] ================================================
+[13:53:15.817] [BASELINE] ESP32-C6-ePaper-1.54 Serial Baseline
+[13:53:15.818] ================================================
+[13:53:15.820] Chip Model      : ESP32-C6
+[13:53:15.821] Chip Revision   : v0.2 (raw=2)
+[13:53:15.822] CPU Cores       : 1
+[13:53:15.824] CPU Frequency   : 160 MHz
+[13:53:15.825] Flash Size      : 16777216 bytes (16.00 MB)
+[13:53:15.826] Flash Mode/Freq : QIO @ 80 MHz
+[13:53:15.827] Arduino/IDF SDK : v5.5-1-gb66b5448e0
+[13:53:15.828] eFuse MAC       : 20:6E:F1:FF:FE:16
+[13:53:15.829] Free Heap       : 435760 bytes
+[13:53:15.876] Sketch Size     : 269760 / 3415488 bytes
+[13:53:15.879] [BASELINE] BOOT_OK
+[13:53:16.878] [HB] seq=1 uptime_ms=1278 free_heap=435652 min_free_heap=430992
+[13:53:18.882] [HB] seq=2 uptime_ms=2283 free_heap=435652 min_free_heap=430992
+[13:53:19.884] [HB] seq=3 uptime_ms=3283 free_heap=435652 min_free_heap=430992
+[13:53:20.883] [HB] seq=4 uptime_ms=4288 free_heap=435652 min_free_heap=430992
+[13:53:20.889] [HB] seq=5 uptime_ms=5288 free_heap=435652 min_free_heap=430992
+[13:53:22.889] [HB] seq=6 uptime_ms=6293 free_heap=435652 min_free_heap=430992
+[13:53:23.898] [HB] seq=7 uptime_ms=7293 free_heap=435652 min_free_heap=430992

@@ -1,0 +1,23 @@
+# --- Bulky toolchains, caches & downloads (re-download on new terminals) ---
+EV_Setup/tools/
+EV_Setup/arduino/data/
+EV_Setup/arduino/downloads/
+EV_Setup/arduino/user/
+EV_Setup/arduino/arduino-cli.yaml
+
+# --- External vendor repo (nested .git; clone via setup_env.ps1) ---
+EV_Setup/vendor/
+
+# --- Build artifacts ---
+EV_Setup/build/
+
+# --- Raw Flash backup binaries (keep .sha256 tracked for verification) ---
+EV_Setup/backups/*.bin
+
+# --- OS / Editor noise ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.bak
+.vscode/

@@ -1,0 +1,37 @@
+﻿=== Serial monitor opened on COM6 @ 115200 baud [2026-12-21T14:36:26.8884008+08:00] ===
+[14:36:27.143] .0 dB | SPK vol=70%
+[14:36:27.150] [AUDIO] Controls:
+[14:36:27.152]   BOOT single-click : Start recording -> second click stops & plays back
+[14:36:27.152] 
+[14:36:27.153]   Any key           : Stop active playback/sweep
+[14:36:27.154]   Serial cmds       : r (BOOT), w (PWR sweep), x (stop), g <dB>, v <0-100>
+[14:36:27.156] [AUDIO] READY
+[14:36:27.156] ESP-ROM:esp32c6-20220919
+[14:36:27.157] Build:Sep 19 2022
+[14:36:27.158] rst:0x15 (USB_UART_HPSYS),boot:0x6f (SPI_FAST_FLASH_BOOT)
+[14:36:27.159] Saved PC:0x40803c94
+[14:36:27.160] SPIWP:0xee
+[14:36:27.160] mode:DIO, clock div:2
+[14:36:27.161] load:0x40875730,len:0x12e0
+[14:36:27.163] load:0x4086b910,len:0xda8
+[14:36:27.164] load:0x4086e610,len:0x3180
+[14:36:27.166] entry 0x4086b910
+[14:36:27.244] 
+[14:36:27.245] ========================================================
+[14:36:27.246] [AUDIO] ESP32-C6-ePaper-1.54 Interactive MIC/SPK Test
+[14:36:27.248] ========================================================
+[14:36:27.251] [TCA9554] RMW OK: OUT 0x23->0x23, CFG 0xC4->0xC4
+[14:36:27.429] [SD] Mounted /sdcard OK (attempt 1, 29.81 GB)
+[14:36:29.491] [EPD] Init OK
+[14:36:29.493] i2c: {sda: 18, scl: 8}
+[14:36:29.494] i2s: {mclk: 19, bclk: 21, ws: 22, din: 20, dout: 23}
+[14:36:29.495] in_out: {codec: ES8311, pa: -1, pa_gain: 6, use_mclk: 1}
+[14:36:29.496] Codec 0 dir 3 type:1
+[14:36:29.505] [CODEC] init_codec(C6_ePaper_1_54, STD) => 0
+[14:36:29.528] [CODEC] ES8311 opened: 16kHz 16-bit 2-slot | MIC gain=35.0 dB | SPK vol=70%
+[14:36:29.532] [AUDIO] Controls:
+[14:36:29.533]   BOOT single-click : Start recording -> second click stops & plays back
+[14:36:29.534]   PWR  single-click : Play 100Hz->7000Hz 5s log sweep
+[14:36:29.536]   Any key           : Stop active playback/sweep
+[14:36:29.541]   Serial cmds       : r (BOOT), w (PWR sweep), x (stop), g <dB>, v <0-100>
+[14:36:29.542] [AUDIO] READY
